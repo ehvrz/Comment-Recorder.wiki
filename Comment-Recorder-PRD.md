@@ -34,10 +34,13 @@ Technical explanation:
 3. If there are more than 2000 comments, it will ask comments from the next comments page.
 
 
-Open issues:
-1. How to prevent user block due to too many API calls
+Gaps / Open issues:
+1. We can't say if the user deleted the comment or the host. 
+    - We can ask the users
+    - We can estimate
+2. How to prevent application block due to too many API calls
     - Need a Facebook application with more than 100 users.
     - Work from fake profile? Easy for Facebook to recognize this..
-2. QA
+3. QA
     - Need to check if we are reporting "deleted" on comments that weren't deleted
     - 
