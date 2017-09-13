@@ -14,14 +14,30 @@ Requirements:
     - In the 3-48 hours - scan every 10 minutes.
     - In the 48-72 hours - scan every 1 hour.
 
+Output:
+1. The output will be a table with the following columns, for ALL the posts together.
+   - Scan timestamp (IST)
+   - Page URL / Page name
+   - post
+   - Post timestamp (IST)
+   - Comment's timestamp (IST)
+   - Comment's user name
+   - Comment's user_id
+   - Comment's content
+   - Comment_id
+   - "deleted" tag (True=deleted, false=exist)
+2. The table will be sent as CSV to a dedicated email list.
 
 Technical explanation:
 1. The application will request the API, for a specific page, all the posts from the last 72 hours
 2. Then it will ask the posts' comments from the last 72 hours OR 2000 comments (comments page max comments amount).
 3. If there are more than 2000 comments, it will ask comments from the next comments page.
 
+
 Open issues:
 1. How to prevent user block due to too many API calls
- - Need a Facebook application with more than 100 users.
- - Work from fake profile? Easy for Facebook to recognize this..
-2. 
+    - Need a Facebook application with more than 100 users.
+    - Work from fake profile? Easy for Facebook to recognize this..
+2. QA
+    - Need to check if we are reporting "deleted" on comments that weren't deleted
+    - 
