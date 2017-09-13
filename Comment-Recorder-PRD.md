@@ -8,11 +8,11 @@ Requirements:
 2. On each page, the program will scan posts and their comments, and document them.
 3. The application will scan frequently the posts and their comments according to the definitions below, and will tag deleted comments. 
 4. Scan definitions:
- - Scan only posts that were published in the last 72 hours.
- - To preserve API calls - Don't scan between 2:00 and 7:00 AM IST.
- - In the 0-3 following hours to the post release, scan every 2 minutes.
- - In the 3-48 hours - scan every 10 minutes.
- - In the 48-72 hours - scan every 1 hour.
+    - Scan only posts that were published in the last 72 hours.
+    - To preserve API calls - Don't scan between 2:00 and 7:00 AM IST.
+    - In the 0-3 following hours to the post release, scan every 2 minutes.
+    - In the 3-48 hours - scan every 10 minutes.
+    - In the 48-72 hours - scan every 1 hour.
 
 
 Technical explanation:
